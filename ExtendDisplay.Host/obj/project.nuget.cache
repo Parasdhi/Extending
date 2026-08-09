@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "QJdf2nbO3KM=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\extend with lenovo tab\\ExtendDisplay.Host\\ExtendDisplay.Host.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Paras Dhillon\\.nuget\\packages\\microsoft.win32.systemevents\\9.0.1\\microsoft.win32.systemevents.9.0.1.nupkg.sha512",
+    "C:\\Users\\Paras Dhillon\\.nuget\\packages\\sharpgen.runtime\\2.4.2-beta\\sharpgen.runtime.2.4.2-beta.nupkg.sha512",
+    "C:\\Users\\Paras Dhillon\\.nuget\\packages\\sharpgen.runtime.com\\2.4.2-beta\\sharpgen.runtime.com.2.4.2-beta.nupkg.sha512",
+    "C:\\Users\\Paras Dhillon\\.nuget\\packages\\system.drawing.common\\9.0.1\\system.drawing.common.9.0.1.nupkg.sha512",
+    "C:\\Users\\Paras Dhillon\\.nuget\\packages\\system.text.json\\9.0.1\\system.text.json.9.0.1.nupkg.sha512",
+    "C:\\Users\\Paras Dhillon\\.nuget\\packages\\vortice.direct3d11\\3.8.1\\vortice.direct3d11.3.8.1.nupkg.sha512",
+    "C:\\Users\\Paras Dhillon\\.nuget\\packages\\vortice.directx\\3.8.1\\vortice.directx.3.8.1.nupkg.sha512",
+    "C:\\Users\\Paras Dhillon\\.nuget\\packages\\vortice.dxgi\\3.8.1\\vortice.dxgi.3.8.1.nupkg.sha512",
+    "C:\\Users\\Paras Dhillon\\.nuget\\packages\\vortice.mathematics\\2.0.0\\vortice.mathematics.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
